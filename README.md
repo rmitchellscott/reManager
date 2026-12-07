@@ -38,7 +38,7 @@ Video walkthrough of setup and features: https://www.youtube.com/watch?v=AiLoDKf
 
 - **Mod packaging issues** should be submitted to the [Vellum package repository](https://github.com/vellum-dev/vellum).
 - **Issues with the software being packaged** should be submitted to the relevant upstream projects, which are linked in the mod catalog and in each mod's details in reManager.
-- **Issues with reManager itself** should be opened in this repository.
+- **Issues with reManager itself** should be reported on the [support site](https://support.remanager.io).
 - **For general questions or help**, join the [community Discord](https://discord.gg/u3P9sDW) where many helpful and knowledgeable people, including mod developers, are active.
 
 ## Installation
